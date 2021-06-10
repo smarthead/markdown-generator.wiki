@@ -1,5 +1,6 @@
 ## `Code`
 
+Represents markdown code-block  e.g \```csharp\nRandom string\n```\n
 ```csharp
 public class Markdown.Generator.Core.Elements.Code
     : ElementBase
@@ -15,6 +16,7 @@ Methods
 
 ## `CodeQuote`
 
+Represents markdown single-line code-block  e.g \`code`
 ```csharp
 public class Markdown.Generator.Core.Elements.CodeQuote
     : ElementBase
@@ -51,6 +53,7 @@ Methods
 
 ## `Header`
 
+Represents markdown header  e.g \## header\n
 ```csharp
 public class Markdown.Generator.Core.Elements.Header
     : ElementBase
@@ -64,16 +67,9 @@ Methods
 | `String` | Create() |  | 
 
 
-## `Header<T>`
-
-```csharp
-public class Markdown.Generator.Core.Elements.Header<T>
-    : Header
-
-```
-
 ## `Image`
 
+Represents markdown image  e.g \![title]\(url)
 ```csharp
 public class Markdown.Generator.Core.Elements.Image
     : ElementBase
@@ -89,6 +85,7 @@ Methods
 
 ## `Link`
 
+Represents markdown link  e.g \[title](url)
 ```csharp
 public class Markdown.Generator.Core.Elements.Link
     : ElementBase
@@ -102,16 +99,9 @@ Methods
 | `String` | Create() |  | 
 
 
-## `LinkList`
-
-```csharp
-public class Markdown.Generator.Core.Elements.LinkList
-    : List
-
-```
-
 ## `List`
 
+Represents markdown list item  e.g \- list\n
 ```csharp
 public class Markdown.Generator.Core.Elements.List
     : ElementBase
