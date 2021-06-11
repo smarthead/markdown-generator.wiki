@@ -33,6 +33,13 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `EventInfo[]` | GetEvents() |  | 
+| `FieldInfo[]` | GetFields() |  | 
+| `MethodInfo[]` | GetMethods() |  | 
+| `PropertyInfo[]` | GetProperties() |  | 
+| `EventInfo[]` | GetStaticEvents() |  | 
+| `MethodInfo[]` | GetStaticMethods() |  | 
+| `PropertyInfo[]` | GetStaticProperties() |  | 
 | `String` | ToString() |  | 
 
 
@@ -42,6 +49,13 @@ Methods
 public class Markdown.Generator.Core.MarkdownBuilder
 
 ```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `IEnumerable<ElementBase>` | Elements |  | 
+
 
 Methods
 
@@ -82,6 +96,7 @@ Static Methods
 | --- | --- | --- | 
 | `MarkdownableType[]` | Load(`String` dllPath, `String` namespaceMatch) |  | 
 | `MarkdownableType[]` | Load(`Assembly[]` assemblies, `String` namespaceMatch) |  | 
+| `MarkdownableType[]` | Load(`Type[]` types) |  | 
 
 
 ## `MemberType`
